@@ -1,0 +1,59 @@
+body{
+
+    font-family: Arial;
+    background: #f0f2f5;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+.contenedor{
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    width: 350px;
+
+    text-align: center;
+
+    box-shadow: 0px 0px 10px gray;
+}
+
+input{
+
+    width: 80%;
+
+    padding: 10px;
+
+    margin-bottom: 10px;
+}
+
+button{
+
+    padding: 10px 20px;
+
+    border: none;
+
+    background: blue;
+
+    color: white;
+
+    cursor: pointer;
+}
+
+button:hover{
+
+    background: darkblue;
+}
+
+#resultado{
+
+    margin-top: 20px;
+}
